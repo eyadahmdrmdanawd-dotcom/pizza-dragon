@@ -1,0 +1,151 @@
+<head>
+    <title>pizza dragon</title>
+    <style>
+        body {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+      background-color: #fffde7;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    header {
+      background-color: #ff7043;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    form {
+      background-color: #fff3e0;
+      width: 90%;
+      max-width: 800px;
+      margin: 30px auto;
+      padding: 25px;
+      border-radius: 10px;
+    }
+
+    .form-row {
+      margin-bottom: 15px;
+    }
+
+    .form-row label {
+      display: inline-block;
+      width: 120px;
+      font-weight: bold;
+      color: #e65100;
+      vertical-align: top;
+    }
+
+    .form-row input[type="text"],
+    .form-row input[type="tel"],
+    .form-row select,
+    .form-row textarea {
+      width: 65%;
+      padding: 8px;
+      border: 1px solid #ffccbc;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    .form-row .options {
+      display: inline-block;
+      width: 65%;
+    }
+
+    .form-row .options label {
+      display: inline-block;
+      margin-left: 10px;
+      font-weight: normal;
+      color: #5d4037;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    button {
+      background-color: #ff7043;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      margin-top: 20px;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    button:hover {
+      background-color: #f4511e;
+    }
+  </style>
+</head>
+<body dir="rtl">
+
+  <header>
+    <h1>🍟 نموذج طلب وجبة</h1>
+    <p>املأ النموذج لإرسال طلبك للمطعم</p>
+  </header>
+<nav>
+  <a href="s1.html">العودة</a>
+</nav>
+  <form>
+    <div class="form-row">
+      <label for="name">الاسم:</label>
+      <input type="text" id="name" name="name" required placeholder="اكتب اسمك">
+    </div>
+
+    <div class="form-row">
+      <label for="phone">رقم الهاتف:</label>
+      <input type="tel" id="phone" name="phone" required placeholder="010...">
+    </div>
+
+    <div class="form-row">
+      <label>الوجبة:</label>
+      <div class="options">
+        <input type="radio" id="pizza" name="meal" value="بيتزا" required>
+        <label for="pizza">بيتزا</label>
+
+        <input type="radio" id="burger" name="meal" value="برجر">
+        <label for="burger">برجر</label>
+
+        <input type="radio" id="noodles" name="meal" value="نودلز">
+        <label for="noodles">نودلز</label>
+      </div>
+    </div>
+
+    <div class="form-row">
+      <label for="size">الحجم:</label>
+      <select id="size" name="size" required>
+        <option value="">اختر الحجم</option>
+        <option value="ميديم">ميديم</option>
+        <option value="لارج">لارج</option>
+        <option value="عائلي">عائلي</option>
+      </select>
+    </div>
+
+    <div class="form-row">
+      <label>الإضافات:</label>
+      <div class="options">
+        <input type="checkbox" id="cheese" name="extras" value="جبنة">
+        <label for="cheese">جبنة</label>
+
+        <input type="checkbox" id="ketchup" name="extras" value="كاتشب">
+        <label for="ketchup">كاتشب</label>
+
+        <input type="checkbox" id="fries" name="extras" value="بطاطس">
+        <label for="fries">بطاطس</label>
+      </div>
+    </div>
+
+    <div class="form-row">
+      <label for="notes">ملاحظات:</label>
+      <textarea id="notes" name="notes" rows="4" placeholder="مثلاً: بدون بصل..."></textarea>
+    </div>
+
+    <button type="submit">إرسال الطلب</button>
+  </form>
+
+    
+</body>
